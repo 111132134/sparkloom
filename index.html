@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sparkloom · 粒子工作台</title>
+  <link rel="stylesheet" href="screen.css">
+  <script defer src="engine.js"></script>
+  <script defer src="player.js"></script>
+  <script defer src="workbench.js"></script>
+</head>
+<body>
+  <header>
+    <h1><svg width="38" height="38" viewBox="-19 -19 38 38" aria-hidden="true"><path fill="currentColor" d="M0-19L2-5L14-14L5-2L19 0L5 2L14 14L2 5L0 19L-2 5L-14 14L-5 2L-19 0L-5-2L-14-14L-2-5Z"/></svg>Sparkloom</h1>
+    <nav>
+      <button id="load">打开参数</button>
+      <input type="file" id="file" accept=".json,application/json" hidden>
+      <button id="save">保存参数</button>
+      <button id="png">透明 PNG ↓</button>
+      <button id="html">导出网页 ↓</button>
+    </nav>
+  </header>
+  <main>
+    <section class="bench">
+      <div id="presets" aria-label="粒子预设"></div>
+      <div class="stage">
+        <canvas width="1200" height="750" id="effect" aria-label="粒子预览，拖动可改变发射位置"></canvas>
+        <span id="marker" hidden></span>
+      </div>
+      <div class="hint">
+        <span id="hint">拖动画面移动发射点</span>
+        <span id="count"></span>
+        <button id="checkers" aria-pressed="false">棋盘底</button>
+      </div>
+      <div class="timeline">
+        <div class="transport">
+          <button id="previous" title="上一帧" aria-label="上一帧"><svg viewBox="0 0 20 20"><path d="M4 3h2v14H4zM16 3L7 10l9 7Z"/></svg></button>
+          <button id="play" aria-label="播放"></button>
+          <button id="next" title="下一帧" aria-label="下一帧"><svg viewBox="0 0 20 20"><path d="M14 3h2v14h-2zM4 3l9 7-9 7Z"/></svg></button>
+          <output id="clock"></output><span id="frame"></span>
+          <label><input type="checkbox" checked id="loop">循环</label>
+        </div>
+        <div class="film">
+          <div id="strip"></div>
+          <div id="cursor"></div>
+          <input type="range" id="time" min="0" max="359" step="1" value="121" aria-label="逐帧定位">
+        </div>
+        <div class="ruler"><span>0 s</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6 s</span></div>
+      </div>
+    </section>
+    <aside>
+      <div class="row"><h2 id="style"></h2><button id="reset">恢复预设</button></div>
+      <div class="seed row"><label for="seed">随机种子</label><input id="seed" type="number" min="1" max="99999999" step="1"><button id="reroll" title="换一个种子">换一组</button></div>
+      <div class="colors"><h3>色板</h3><div id="palette"></div></div>
+      <div id="controls"></div>
+      <div class="coordinates">
+        <label>X <input id="x" type="number" min="0" max="100" step=".1" aria-label="水平百分比"> %</label>
+        <label>Y <input id="y" type="number" min="0" max="100" step=".1" aria-label="垂直百分比"> %</label>
+      </div>
+    </aside>
+  </main>
+  <output role="status" id="message" hidden></output>
+</body>
+</html>

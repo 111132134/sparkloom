@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "type": "paper",
+  "seed": 71832,
+  "x": 0.48,
+  "y": 0.86,
+  "rate": 128,
+  "speed": 889,
+  "spread": 86,
+  "direction": 3,
+  "gravity": 578,
+  "wind": 8,
+  "life": 3.1,
+  "size": 13,
+  "trail": 0.04,
+  "colors": [
+    "#f3c335",
+    "#fa6359",
+    "#60e8be"
+  ]
+}

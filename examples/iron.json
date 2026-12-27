@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "type": "iron",
+  "seed": 71832,
+  "x": 0.39,
+  "y": 0.84,
+  "rate": 438,
+  "speed": 751,
+  "spread": 103,
+  "direction": 19,
+  "gravity": 503,
+  "wind": 17,
+  "life": 2.15,
+  "size": 3.1,
+  "trail": 0.29,
+  "colors": [
+    "#fff9c1",
+    "#ffa638",
+    "#fa4321"
+  ]
+}

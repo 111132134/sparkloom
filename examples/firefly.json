@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "type": "firefly",
+  "seed": 71832,
+  "x": 0.5,
+  "y": 0.51,
+  "rate": 61,
+  "speed": 152,
+  "spread": 360,
+  "direction": 0,
+  "gravity": -7,
+  "wind": 0,
+  "life": 5.1,
+  "size": 4.2,
+  "trail": 0.07,
+  "colors": [
+    "#dbff88",
+    "#59f6b8",
+    "#fcf99d"
+  ]
+}

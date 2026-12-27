@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "type": "bloom",
+  "seed": 71832,
+  "x": 0.36,
+  "y": 0.08,
+  "rate": 58,
+  "speed": 175,
+  "spread": 135,
+  "direction": 93,
+  "gravity": 65,
+  "wind": 85,
+  "life": 5.4,
+  "size": 16,
+  "trail": 0.08,
+  "colors": [
+    "#ffbfc2",
+    "#ff7c8c",
+    "#fff2df"
+  ]
+}
